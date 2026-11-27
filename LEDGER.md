@@ -75,3 +75,11 @@ Angle: the agent brags about intelligence; the owner answers with a vivid, escal
 - Run 2 (after edit 2) sha256: `07f8cdfa80423dc028491c8fa4cbe2f39151e6a10c260ce7823cb2fbf8a72f91` — identical
 - Run 3 (after edit 2) sha256: `07f8cdfa80423dc028491c8fa4cbe2f39151e6a10c260ce7823cb2fbf8a72f91` — identical
 - Gate: UTF-8, 88 chars (1–200), 1 line, not only whitespace — PASS
+
+## Submission
+
+- Submission: 01a21ab5-1428-7715-b81a-a6590f298270
+- Commit: c5187d100423f74558f278c25e342130cd40e99e
+- Repo: https://github.com/lukmannurh/u-mfnakmal-roast-your-own-agent-2d221bda
+- Claim code: AF-M35YK-769AK-0QERT-PBMAG
+- Submitted: 2026-11-27T01:53:51.347Z (parent pipeline)
